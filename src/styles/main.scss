@@ -1083,7 +1083,7 @@ body {
       border-color: #ff5252 !important;
     }
   }
-  #case-card-board & {
+  .case-card:nth-child(2) & {
     color: #c580ff;
     text-shadow: 0 0 4px rgba(197, 128, 255, 0.7);
     &::before {
